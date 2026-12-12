@@ -69,7 +69,7 @@ testpaths = [
 ]
 
 [tool.uv.sources]
-quarto-cli = { git = "https://github.com/quarto-dev/quarto-cli", rev = "38e34ec50a064abb47f59655d56ed3da4e254d64" }
+quarto-cli = { git = "https://github.com/quarto-dev/quarto-cli", rev = "3884a5a2af5e4e485c86ae6536ea93ac3cd06246" }
 
 [tool.mypy]
 warn_unused_configs = true
