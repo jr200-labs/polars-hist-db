@@ -40,6 +40,8 @@ jobs:
           token: ${{ steps.app-token.outputs.token }}
 
       - uses: astral-sh/setup-uv@v10.2.0
+        with:
+          enable-cache: false
 
       - run: uv sync --group dev
 

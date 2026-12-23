@@ -48,6 +48,8 @@ jobs:
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.2.0
+        with:
+          enable-cache: false
 
       - name: Mint App token (private git deps)
         id: git-auth
