@@ -1,4 +1,4 @@
-ref: shared-v0.1.95
+ref: org-channel-2
 # See jr200-labs/github-action-templates/AGENTS.md for the catalogue.
 #
 # Integration tests (pytest -m integration) are not run in CI by any
@@ -13,3 +13,4 @@ workflows:
   - quarto-docs
   - wheel
   - release
+caller-ref: shared-v0.1.164
